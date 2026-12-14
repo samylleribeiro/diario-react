@@ -1,0 +1,219 @@
+/* ===== ESTILO GERAL ===== */
+body {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e3f2fd; /* Azul clarinho */
+    padding: 40px 20px;
+}
+body.com-transicao {
+    transition: background-color 0.5s ease;
+}
+/* ===== TÍTULO ===== */
+h1,h2 {
+    color: #1565c0;
+    margin-top: 50px; 
+    margin-bottom: 30px;
+}
+/*paragrafos*/
+p{
+    font-size: 16px;
+    color:#1565c0;
+    margin-bottom: 20px;
+}
+/* ===== ENTRADAS (INPUTS E LABELS E TEXTARE) ===== */
+#escrever {
+    max-width: 500px;
+    width: 100%; /*no celular ela encolhe no notbook usa o max-width*/
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column; /* Faz um ficar embaixo do outro */
+    gap: 15px; /* Dá um espacinho entre o título e o texto */
+}
+
+label {
+    font-size: 16px;
+    color: #1565c0;
+    font-weight: bold;
+    display: block;   
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+input{
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box; /*input não passa da borda do celular*/
+}
+
+textarea {
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+    width: 100%;
+    height: 150px; /* Aumenta a altura para caber o texto do diário 📝 */
+    resize: vertical; /* Permite o usuário esticar só para baixo se quiser */
+    box-sizing: border-box;
+}
+
+input:focus,textarea:focus {
+    border-color: #1565c0; 
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+#inputs-login{
+    display: flex;
+    flex-wrap: wrap;           /*se não couber no celular, ele quebra a linha! */
+    justify-content: center;   /* Centraliza tudo no meio da tela */
+    gap: 20px;                 /* Dá um espacinho show de lado e de cima entre os campos */
+    margin-bottom: 20px;       /* Afasta os campos dos botões de baixo */
+}
+/* ===== BOTÕES GENERÍCOS ===== */
+button {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px; /* Ajustado levemente */
+    font-size: 16px;
+    background-color: #64b5f6; 
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s, background-color 0.3s;
+}
+/*botão login e cadastro do mesmo tamanho*/
+#btn-login, #btn-cadastro {
+    width: 150px; /* Mesma largura para ambos */
+}
+/*botão salvas e salvas do mesmo tamanho*/
+#btn-salvar,#ant-salvas {
+    width: 220px;
+}
+button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+/* Cor mensagens de erro ou sucesso*/
+.sucesso{
+    color: green;
+    min-height: 22px; /* Garante que o espaço para a mensagem seja reservado, mesmo quando não há mensagem,evitando que os botões abaixo se movam */
+}
+.erro{
+    color: red;
+    min-height: 22px;
+}
+/* ===== BOTÃO NOTURNO E VOLTAR FLUTUANTES===== */
+#btn-noturno {
+    position: fixed;
+    top: 20px;
+    right: 20px; /*no canto superior direito*/
+    width: 45px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 20px;
+    z-index: 1000;
+}
+
+#btn-voltar {
+    position: fixed;
+    top: 20px;
+    left: 20px; /*no Canto superior esquerdo */
+    width: 45px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 0;
+    z-index: 1000;
+    background-color: transparent;
+    color: #1565c0;          /* Cor da setinha */
+    box-shadow: none;        /* Remove a sombra */
+    font-size: 25px;
+}
+/* ===== LISTA DE ANOTAÇÕES ===== */
+#lista-de-anotacoes{
+    max-width: 700px; /*largura máxima*/
+    width: 100%; /*ocupa o espaço disponível em telas menores*/
+    margin: 30px auto; /*lista no centro horizontalmente*/
+    box-sizing: border-box;
+}
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    background-color: white; /* Fundo branco para destacar no azul claro */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: background-color 0.5s ease;
+    text-align: left; /* Garante que o texto comece alinhado à esquerda */
+}
+/* Botão pequeno de dentro da lista (🗑) */
+li button {
+    padding: 5px 12px;
+    margin: 0 3px;
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: #ef5350; /* Um vermelhinho para o botão de apagar */
+}
+li button:hover {
+    background-color: #d32f2f;
+}
+/* ===== MODO NOTURNO ===== */
+body.dark-mode {
+    background-color: #121212;
+    color: #e3f2fd;
+}
+
+body.dark-mode h1,
+body.dark-mode h2, 
+body.dark-mode label{
+    color: #90caf9;
+}
+
+body.dark-mode li {
+    background-color: #1e1e1e; /* Fundo escuro para a li no modo noturno */
+    color: #e3f2fd;
+}
+/*input e textare no modo noturno*/
+body.dark-mode input, body.dark-mode textarea {
+    background-color: #1e1e1e;
+    color: white;
+    border-color: #555;
+}
+body.dark-mode input:focus, body.dark-mode textarea:focus {
+    border-color: #90caf9;
+}
+/* Botão padrão no modo escuro */
+body.dark-mode button {
+    background-color: #1565c0; 
+}
+body.dark-mode button:hover {
+    background-color: #1565c0;
+}
+
+/* Botão Limpar ganha um cinza mais escuro no modo noturno */
+body.dark-mode #btn-limpar {
+    background-color: #4f5b62
+}
+body.dark-mode #btn-limpar:hover {
+    background-color: #37474f
+}
+
+/* Botões pequenos de dentro da lista ( 🗑) no modo escuro */
+body.dark-mode li button {
+    background-color: #c62828;
+    color: white;
+}
+body.dark-mode li button:hover {
+    background-color: #b71c1c;
+}

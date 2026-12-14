@@ -8,7 +8,7 @@ body {
 body.com-transicao {
     transition: background-color 0.5s ease;
 }
-/* ===== TÍTULO ===== */
+/* ===== TÍTULOS ===== */
 h1,h2 {
     color: #1565c0;
     margin-top: 50px; 
@@ -92,9 +92,9 @@ button {
 }
 /*botão login e cadastro do mesmo tamanho*/
 #btn-login, #btn-cadastro {
-    width: 150px; /* Mesma largura para ambos */
+    width: 150px; 
 }
-/*botão salvas e salvas do mesmo tamanho*/
+/*botão salvar e salvas do mesmo tamanho*/
 #btn-salvar,#ant-salvas {
     width: 220px;
 }
@@ -200,15 +200,6 @@ body.dark-mode button {
 body.dark-mode button:hover {
     background-color: #1565c0;
 }
-
-/* Botão Limpar ganha um cinza mais escuro no modo noturno */
-body.dark-mode #btn-limpar {
-    background-color: #4f5b62
-}
-body.dark-mode #btn-limpar:hover {
-    background-color: #37474f
-}
-
 /* Botões pequenos de dentro da lista ( 🗑) no modo escuro */
 body.dark-mode li button {
     background-color: #c62828;
